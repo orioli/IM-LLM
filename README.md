@@ -177,5 +177,10 @@ python compare_runs_chart.py --models opus deepseek qwen glm   # Claude and Chin
 ```
 
 ## Citation
+This is working paper not peer reviewed yet. Berengueres, Jose and Mutaikhan, Almubdi and Magrans de Abril, Marc, Tokenomics of Brainstorming with Knowledge Graphs (October 31, 2026). Available at SSRN:  [![DOI](https://img.shields.io/badge/DOI-10.2139%2Fssrn.7676699-blue)](http://dx.doi.org/10.2139/ssrn.7688484)
+
+OR
 
 [![DOI](https://img.shields.io/badge/DOI-10.2139%2Fssrn.7676699-blue)](https://doi.org/10.2139/ssrn.7676699)
+
+
